@@ -1,0 +1,25 @@
+{
+  "name": "flywheelbee",
+  "displayName": "Flywheelbee",
+  "version": "1.0.35",
+  "description": "Use 38 marketing skills to research search demand, write and revise drafts, plan campaigns, coordinate creative work and report results in Flywheelbee.",
+  "author": {
+    "name": "Flywheelbee",
+    "url": "https://github.com/flywheelbee/plugins"
+  },
+  "homepage": "https://flywheelbee.com",
+  "privacyPolicyUrl": "https://flywheelbee.com/privacy",
+  "icon": "./assets/icon.png",
+  "repository": "https://github.com/flywheelbee/plugins",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "keyword-research",
+    "serp",
+    "site-audit",
+    "backlinks",
+    "search-console",
+    "rank-tracking",
+    "ai-visibility"
+  ]
+}

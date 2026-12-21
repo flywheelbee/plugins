@@ -1,0 +1,16 @@
+{
+  "name": "flywheelbee",
+  "owner": {
+    "name": "Flywheelbee"
+  },
+  "metadata": {
+    "description": "Flywheelbee's plugin marketplace for Cursor."
+  },
+  "plugins": [
+    {
+      "name": "flywheelbee",
+      "source": "plugins/flywheelbee",
+      "description": "SEO data for your agent. Research keywords and competitors, audit sites, track rankings, and use Search Console data."
+    }
+  ]
+}

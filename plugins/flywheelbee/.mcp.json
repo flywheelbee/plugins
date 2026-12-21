@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "flywheelbee": {
+      "type": "http",
+      "url": "https://app.flywheelbee.com/mcp"
+    }
+  }
+}

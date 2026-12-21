@@ -1,0 +1,16 @@
+{
+  "name": "flywheelbee",
+  "owner": {
+    "name": "Flywheelbee",
+    "url": "https://github.com/flywheelbee/plugins"
+  },
+  "description": "Flywheelbee's Codex plugin marketplace.",
+  "plugins": [
+    {
+      "name": "flywheelbee",
+      "source": "./plugins/flywheelbee",
+      "description": "Keyword research, competitor research, backlinks, site audits, rank tracking and AI visibility for your AI agent.",
+      "category": "Productivity"
+    }
+  ]
+}
