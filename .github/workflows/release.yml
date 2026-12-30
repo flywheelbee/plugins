@@ -1,0 +1,40 @@
+name: Release Flywheelbee plugin
+
+on:
+  push:
+    branches: [main]
+    paths: ["plugins/flywheelbee/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: flywheelbee-plugin-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.repository == 'flywheelbee/plugins' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Release the published plugin version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          version=""
+          for client in claude codex cursor; do
+            manifest="plugins/flywheelbee/.${client}-plugin/plugin.json"
+            current=$(gh api "repos/$GITHUB_REPOSITORY/contents/$manifest?ref=$GITHUB_SHA" --jq .content | base64 -d | jq -er '.version')
+            [[ "$current" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+            [[ -z "$version" || "$current" == "$version" ]]
+            version="$current"
+          done
+          tag="v$version"
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" &>/dev/null; then
+            echo "$tag already released"
+            exit 0
+          fi
+          gh release create "$tag" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
+            --title "Flywheelbee $version" --generate-notes

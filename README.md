@@ -1,6 +1,6 @@
 # Flywheelbee plugins
 
-Connect to [Flywheelbee](https://app.flywheelbee.com) and install 38 marketing and SEO skills with one plugin. The plugin includes the hosted MCP connection.
+Connect to [Flywheelbee](https://app.flywheelbee.com) and install marketing and SEO skills with one plugin. The plugin includes the hosted MCP connection.
 
 ## Claude Code
 
@@ -23,6 +23,19 @@ Start a new session, approve sign-in and ask Flywheelbee to list your brands.
 ## Cursor
 
 Use the [setup guide](https://app.flywheelbee.com/ai?tab=mcp) for your client.
+
+## Updates
+
+In Claude Code, open `/plugin`, choose **Marketplaces**, select **flywheelbee** and enable auto-update. Run `/reload-plugins` to load updated skills in an existing session.
+
+To update manually in Claude Code, run both commands.
+
+```sh
+claude plugin marketplace update flywheelbee
+claude plugin update flywheelbee@flywheelbee
+```
+
+For Codex, run `codex plugin marketplace upgrade flywheelbee` and start a new session. See [published versions](https://github.com/flywheelbee/plugins/releases).
 
 ## Existing installations
 
