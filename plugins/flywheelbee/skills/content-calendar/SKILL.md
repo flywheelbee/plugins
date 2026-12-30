@@ -17,6 +17,8 @@ Do the reasoning and drafting in this session. Use the current plan allowance. R
 
 2. Lay out local date, time, channel, proposal ID and dependency. Check daylight-saving transitions, overlaps, review time and missing assets. Keep ideas without a proposal in a separate proposed schedule.
 
-3. For requested moves, recheck each original slot and use `reschedule_calendar_item` with the correct ISO timestamp. Verify with `list_calendar`. Report old and new local times plus any locked items. A planned slot is distinct from publication.
+3. For requested moves, recheck each original slot. For approved social posts check `get_publishing_status` and use `manage_social_posts` with reschedule and an ISO timestamp including the offset for each selected ID. Use `reschedule_calendar_item` for waiting drafts. Verify with `list_calendar`. Report old and new local times plus any locked items. A planned slot is distinct from publication.
 
-Optional MCP groups used here include Content and editing, Launches and ads. If a required tool is unavailable, deliver the usable work in chat and identify the exact step still pending. Only describe changes as saved after checking the project record.
+4. On explicit instruction use `manage_social_posts` to undo a recent social approval or cancel selected queued posts back to review. Verify every result. Use `set_publishing_paused` only for a brand-wide request. Explain that resuming can release posts and articles already in the queue. A pause cannot recall an item already sent to a network.
+
+Optional MCP groups used here include Content and editing. If a required tool is unavailable, deliver the usable work in chat and identify the exact step still pending. Only describe changes as saved after checking the project record.

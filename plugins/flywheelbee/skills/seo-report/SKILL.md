@@ -17,6 +17,12 @@ Use this workflow for saved reports, including monthly client updates from `clie
 2. Titles are unique within a project. Saving a second report under an existing title with no `reportId` is rejected, so either pass the `reportId` of the report you are replacing or, for a new report, add its month to the title as "Title and summary" says.
 3. To revise an existing report, work from its summary. `get_report` returns the HTML only with `includeHtml: true`, and an 80 KB report is roughly 20,000 tokens, which most clients truncate. Fetch the HTML only when you need to edit a specific passage, and if what comes back looks cut off, send the user to the app instead of saving over it.
 
+## Saving findings with the report
+
+A report's moves can become work. Pass them to `save_report` as `findings`: one per move, plus other actions from the data worth keeping, best first. Each has the move's heading as its `title`, the deciding number and its source as the `reason`, and the `suggestedKind` that would act on it. Call `list_opportunities` first and leave out work already there. Saving findings plans nothing: the founder or their campaign picks them up.
+
+When you replace a report, send the full list again with unchanged titles for findings that still hold. One you drop closes, unless someone already planned it. When the report is about a campaign, pass that campaign's id from `list_launches` as `launchId`, so the report and its findings show there.
+
 ## Following a template
 
 A project can carry report templates: named, reusable briefs saying who a report is for, which sections it has in what order, how it should sound, and how to sign off. They are listed in project context, and `list_report_templates` returns the full instructions for each one. Templates belong to a project. To reuse one in another project, list it there and save a copy here.

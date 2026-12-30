@@ -21,6 +21,8 @@ Do the reasoning and drafting in this session. Use the current plan allowance. R
 
 ## Save for review
 
-When asked to create drafts, use `send_create_draft_to_inbox` with `projectId`, a nonempty `title` up to 200 characters and the finished fields above. For a preview only, return the copy. Check `list_waiting_drafts` for matching work first. Use `get_proposal` to verify each returned ID. After a timeout check the Inbox before retrying. Return IDs for verified saves and identify any unsaved work.
+For an authorized draft tied to an open opportunity from `get_growth_opportunities`, use `submit_marketing_proposal` with projectId, opportunityId, title, reason, successMeasure and supporting sources. Use `draft.kind` of `article` with headline, targetKeyword and body in `draft.payload`. Verify the returned ID with `get_proposal`. If created is false, report the existing draft and do not claim the new copy was saved. Stop after this submission.
+
+For a standalone draft, use `send_create_draft_to_inbox` with `projectId`, a nonempty `title` up to 200 characters and the finished fields above. For a preview only, return the copy. Check `list_waiting_drafts` for matching work first. Use `get_proposal` to verify each returned ID. After a timeout check the Inbox before retrying. Return IDs for verified saves and identify any unsaved work.
 
 Optional MCP groups used here include Content and editing, Brand settings. If a required tool is unavailable, deliver the usable work in chat and identify the exact step still pending. Only describe changes as saved after checking the project record.

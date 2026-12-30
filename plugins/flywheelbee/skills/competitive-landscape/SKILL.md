@@ -45,6 +45,8 @@ Deliver through the `seo-report` skill, saving with `skill: "competitive-landsca
 
 ## Workflow
 
+For changes since the last review, start with `get_competitive_changes` when available. Set `days` to the requested lookback. Separate newly observed gaps from recurring ones. Do not date a competitor’s action from a discovery date or infer that an empty list means no changes.
+
 1. Define the market query set:
    - Use provided keywords, or call `research_keywords` to build 5-10 representative queries.
    - Include mixed intent: informational, commercial, comparison, and tool/software terms when applicable.

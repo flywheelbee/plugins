@@ -13,7 +13,7 @@ Do the reasoning and drafting in this session. Use the current plan allowance. R
 
 ## Workflow
 
-1. Identify the goal event and its unit. Read `get_google_analytics_measurement_health`, `get_google_analytics_key_events` and `get_funnel` for comparable periods. Check for missing events and tracking changes before interpreting behavior.
+1. Read `get_results` for the selected event and the event saved on the specific change. Check the property, dates and channel before comparing. Legacy signups fields can count all key events. For requested goal changes use `outcome-tracking`. Identify the goal event and its unit. Read `get_google_analytics_measurement_health`, `get_google_analytics_key_events` and `get_funnel` for comparable periods. Check for missing events and tracking changes before interpreting behavior.
 
 2. Use `get_google_analytics_traffic_acquisition` and `get_google_analytics_page_performance` to isolate the affected audience or page. Show counts and denominators. Compare rates only for compatible populations. Treat repeated event counts separately from unique converters and mark zero denominators unavailable.
 

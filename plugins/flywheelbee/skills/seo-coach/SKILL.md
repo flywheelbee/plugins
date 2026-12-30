@@ -112,6 +112,8 @@ Want to go deeper?
 - `creative-director` — Coordinate creative briefs and specialist reviews.
 - `agent-handoff` — Pass scoped work between connected agents.
 - `brand-manager` — Maintain brand facts, voice and visual identity.
+- `marketing-review` — Explain the weekly email, what worked and what to do next.
+- `outcome-tracking` — Track an external edit, select a GA4 goal, retry a check or save a decision.
 - `weekly-marketing-planner` — Choose the next week’s marketing priorities.
 - `campaign-manager` — Manage launch briefs, campaign plans and progress.
 - `client-onboarding` — Set up a client project and collect missing inputs.

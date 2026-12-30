@@ -1,7 +1,7 @@
 {
   "name": "flywheelbee",
-  "version": "1.0.36",
-  "description": "Use 38 marketing skills to research search demand, write and revise drafts, plan campaigns, coordinate creative work and report results in Flywheelbee.",
+  "version": "1.0.40",
+  "description": "Use 40 Flywheelbee marketing skills to track page edits, review weekly results, plan campaigns and draft content with your AI agent.",
   "author": {
     "name": "Flywheelbee",
     "url": "https://github.com/flywheelbee/plugins"
@@ -24,7 +24,7 @@
   "interface": {
     "displayName": "Flywheelbee",
     "shortDescription": "SEO and marketing workflows for your AI agent.",
-    "longDescription": "Use 38 skills with Flywheelbee MCP to research keywords and competitors, track search and AI visibility, and measure conversions. Write articles, social posts and video scripts in your agent and save them to the Inbox for review. Coordinate client work and prepare reports. Rendering requires a connected video tool.",
+    "longDescription": "Use 40 skills with Flywheelbee MCP to review weekly results, track external page edits and remember decisions. Compare search clicks with named GA4 events. Write articles, social posts and video scripts in your agent and save them to the Inbox for review. Coordinate client work and prepare reports. Rendering requires a connected video tool.",
     "developerName": "Flywheelbee",
     "category": "Productivity",
     "capabilities": [
@@ -36,8 +36,8 @@
     "websiteURL": "https://flywheelbee.com",
     "supportURL": "https://github.com/flywheelbee/plugins/issues",
     "defaultPrompt": [
-      "Research keywords for my site and shortlist the best opportunities.",
-      "Audit my site and give me a one-page report with a single next action.",
+      "Read my weekly marketing review. What worked and what should I do next?",
+      "I updated my pricing page. Help me track whether purchases improve.",
       "Track my rankings for these keywords and summarize what changed.",
       "Suggest prompts to track in AI answers for my business and show me the cost.",
       "Which sources and competitors appear in my saved AI answers?"

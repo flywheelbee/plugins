@@ -13,7 +13,7 @@ Do the reasoning and drafting in this session. Use the current plan allowance. R
 
 ## Workflow
 
-1. Read `get_brand_strategy`, `get_results_overview`, `get_topics_overview`, `get_competitors_overview` and `get_pending_strategy_change`. Identify the target customer and current bottleneck.
+1. Compare `get_growth_opportunities` with `get_underperforming_initiatives` before recommending a new investment. Read `get_weekly_review` and `get_marketing_outcomes` (or `get_results` if unavailable) for prior bets, named business events and saved decisions. Follow result IDs to see what happened next. Explain contradictory evidence and avoid calling aggregate key events signups. If history is sparse, propose a test. Read `get_brand_strategy`, `get_results_overview`, `get_topics_overview`, `get_competitors_overview` and `get_pending_strategy_change`. Identify the target customer and current bottleneck.
 
 2. Compare two plausible moves against evidence, resources and time to learn. Choose one and specify the message, channel, first experiment, metric, baseline and a dated decision rule. Make uncertain assumptions explicit.
 
